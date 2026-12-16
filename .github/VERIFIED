@@ -1,0 +1,5 @@
+# Extensions the maintainers reviewed, module and source alike, one id a line. The store
+# marks them as verified. Only maintainers change this file (see CODEOWNERS).
+terminal
+word-count
+writing-assistant
