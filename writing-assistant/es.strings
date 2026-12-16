@@ -55,3 +55,13 @@
 "No usable edit. Try a more specific prompt." = "No se pudo preparar la edición. Prueba con una instrucción más concreta.";
 "What should I write here?" = "¿Qué quieres escribir aquí?";
 "This edit couldn't be applied to the manuscript. Ask again, naming the section." = "Esta edición no se pudo aplicar al manuscrito. Vuelve a pedirla nombrando la sección.";
+"Available agents" = "Agentes disponibles";
+"The agents installed on this computer. Turn one off to leave it out of the lists." = "Los agentes instalados en este computador. Desactiva uno para que no aparezca en las listas.";
+"Autocomplete" = "Autocompletado";
+"Suggest as you type" = "Sugerir mientras escribes";
+"What it reads" = "Qué lee";
+"Open sheet" = "Hoja abierta";
+"With outline" = "Con el índice";
+"Whole manuscript" = "Todo el manuscrito";
+"Suggestions show faint at the end of what you write; Tab accepts them. Apple Intelligence runs on this Mac; other agents get the text around the caret and use their quota." = "Las sugerencias aparecen tenues al final de lo que escribes; Tab las acepta. Apple Intelligence funciona en este Mac; los demás agentes reciben el texto alrededor del cursor y usan su cuota.";
+"Default agent" = "Agente predeterminado";
