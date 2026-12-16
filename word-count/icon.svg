@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="word-count-ground" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbbf24"/>
+      <stop offset="1" stop-color="#ea580c"/>
+    </linearGradient>
+    <pattern id="word-count-pattern" width="56" height="48" patternUnits="userSpaceOnUse">
+      <g transform="scale(1)">
+          <g stroke="#ffffff" stroke-opacity="0.18" stroke-width="3" stroke-linecap="round">
+            <path d="M10 12 V32 M17 12 V32 M24 12 V32 M31 12 V32 M6 28 L35 16"/>
+          </g>
+      </g>
+    </pattern>
+  </defs>
+  <rect width="256" height="256" fill="url(#word-count-ground)"/>
+  <rect width="256" height="256" fill="url(#word-count-pattern)"/>
+  <g stroke="#ffffff" stroke-width="16" stroke-linecap="round">
+            <path d="M80 72 V184 M108 72 V184 M136 72 V184 M164 72 V184"/>
+            <path d="M58 166 L190 90" stroke-opacity="0.92"/>
+          </g>
+</svg>
