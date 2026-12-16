@@ -1,0 +1,90 @@
+format = 1
+[package]
+id = "writing-assistant"
+kind = "extension"
+version = "1.2.2"
+authors = ["gioahumada"]
+license = "MIT"
+name = { en = "Writing Assistant", es = "Asistente de escritura" }
+description = { en = "Chat about your paper, rewrite or translate selected text. Uses your installed Antigravity, Claude Code, OpenCode or Pi and its own sign-in. Your agent and provider may retain messages and charge for usage. Review changes before applying them.", es = "Conversa sobre tu artículo, reescribe o traduce una selección. Usa Antigravity, Claude Code, OpenCode o Pi con su propia sesión. El agente y su proveedor pueden guardar los mensajes y cobrar por el uso. Revisa cada cambio antes de aplicarlo." }
+
+[extension]
+api = 1
+surfaces = ["assistant"]
+permissions = ["agent:send", "manuscript:read", "selection:read", "editor:propose", "agent:web-search"]
+
+[[extension.settings]]
+id = "context"
+kind = "choice"
+group = { en = "Chat", es = "Chat" }
+label = { en = "What a question includes", es = "Qué incluye cada pregunta" }
+description = { en = "The text sent with each message, when the extension may read the manuscript.", es = "El texto que va con cada mensaje, cuando la extensión puede leer el manuscrito." }
+default = { en = "manuscript" }
+options = [
+  { value = "manuscript", label = { en = "Whole manuscript", es = "Todo el manuscrito" } },
+  { value = "active", label = { en = "Open sheet", es = "Hoja abierta" } },
+]
+
+[[extension.settings]]
+id = "rewrite"
+kind = "prompt"
+group = { en = "Writing Tools", es = "Herramientas de escritura" }
+label = { en = "Rewrite", es = "Reescribir" }
+default = { en = "Rewrite the passage for academic clarity in its original language.", es = "Reescribe el pasaje con claridad académica en su idioma original." }
+
+[[extension.settings]]
+id = "translate"
+kind = "prompt"
+group = { en = "Writing Tools", es = "Herramientas de escritura" }
+label = { en = "Translate", es = "Traducir" }
+default = { en = "Translate into English, or Spanish if already English.", es = "Traduce al español o al inglés si ya está en español." }
+
+[[extension.settings]]
+id = "proofread"
+kind = "prompt"
+group = { en = "Writing Tools", es = "Herramientas de escritura" }
+label = { en = "Proofread", es = "Corregir" }
+default = { en = "Correct spelling, grammar and punctuation only, keeping the original language.", es = "Corrige solo la ortografía, gramática y puntuación. Conserva el idioma." }
+
+[[extension.settings]]
+id = "shorten"
+kind = "prompt"
+group = { en = "Writing Tools", es = "Herramientas de escritura" }
+label = { en = "Shorten", es = "Acortar" }
+default = { en = "Make the passage concise in its original language, preserving all claims.", es = "Acorta el texto sin cambiar el idioma ni perder información." }
+
+[[extension.settings]]
+id = "actions"
+kind = "prompts"
+group = { en = "Writing Tools", es = "Herramientas de escritura" }
+label = { en = "Your tools", es = "Tus herramientas" }
+description = { en = "Your own instructions, offered with the others when you right-click selected text.", es = "Tus propias instrucciones, junto a las demás al hacer clic derecho en un texto seleccionado." }
+default = { en = "" }
+
+[[extension.settings]]
+id = "agy"
+kind = "model"
+group = { en = "Default models", es = "Modelos predeterminados" }
+label = { en = "Antigravity" }
+default = { en = "" }
+
+[[extension.settings]]
+id = "claude"
+kind = "model"
+group = { en = "Default models", es = "Modelos predeterminados" }
+label = { en = "Claude Code" }
+default = { en = "" }
+
+[[extension.settings]]
+id = "opencode"
+kind = "model"
+group = { en = "Default models", es = "Modelos predeterminados" }
+label = { en = "OpenCode" }
+default = { en = "" }
+
+[[extension.settings]]
+id = "pi"
+kind = "model"
+group = { en = "Default models", es = "Modelos predeterminados" }
+label = { en = "Pi" }
+default = { en = "" }
