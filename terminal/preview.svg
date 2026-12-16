@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#f5f5f6"/>
+  <rect x="80" y="56" width="480" height="248" rx="14" fill="#ffffff" stroke="#e3e3e6"/>
+  <path d="M80 70a14 14 0 0 1 14-14h452a14 14 0 0 1 14 14v26H80z" fill="#f5f5f6"/>
+  <line x1="80" y1="96" x2="560" y2="96" stroke="#e3e3e6"/>
+  <circle cx="104" cy="76" r="5" fill="#d1d1d6"/><circle cx="122" cy="76" r="5" fill="#d1d1d6"/><circle cx="140" cy="76" r="5" fill="#d1d1d6"/>
+  <g font-family="Menlo, monospace" font-size="15">
+    <text x="104" y="132" fill="#2f8a3b">~/thesis</text><text x="182" y="132" fill="#1d1d1f">$ typst compile main.typ</text>
+    <text x="104" y="160" fill="#6b6b72">compiled in 412 ms</text>
+    <text x="104" y="188" fill="#2f8a3b">~/thesis</text><text x="182" y="188" fill="#1d1d1f">$ git status</text>
+    <text x="104" y="216" fill="#1d1d1f">On branch main</text>
+    <text x="104" y="244" fill="#c4342d">  modified: sections/methods.md</text>
+    <text x="104" y="272" fill="#2f8a3b">~/thesis</text><text x="182" y="272" fill="#1d1d1f">$</text>
+    <rect x="198" y="259" width="9" height="17" fill="#1d1d1f"/>
+  </g>
+</svg>

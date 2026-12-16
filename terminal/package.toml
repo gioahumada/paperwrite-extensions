@@ -1,0 +1,15 @@
+format = 1
+
+[package]
+id = "terminal"
+kind = "extension"
+version = "1.0.1"
+authors = ["gioahumada"]
+license = "MIT"
+name = { en = "Terminal", es = "Terminal" }
+description = { en = "A terminal under the page for each project, opened beside Export and started in the project's folder. Its commands run as you, with your access.", es = "Una terminal bajo la página para cada proyecto, que se abre junto a Exportar y empieza en la carpeta del proyecto. Sus comandos se ejecutan como tú, con tu acceso." }
+
+[extension]
+api = 1
+surfaces = ["terminal"]
+permissions = ["terminal:run"]
