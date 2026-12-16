@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="writing-assistant-ground" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+    <pattern id="writing-assistant-pattern" width="60.0" height="60.0" patternUnits="userSpaceOnUse">
+      <g transform="scale(1.5)">
+          <path d="M10 4 L11.6 8.4 L16 10 L11.6 11.6 L10 16 L8.4 11.6 L4 10 L8.4 8.4Z" fill="#ffffff" fill-opacity="0.16"/>
+          <path d="M30 24 L31 27 L34 28 L31 29 L30 32 L29 29 L26 28 L29 27Z" fill="#ffffff" fill-opacity="0.1"/>
+      </g>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="url(#writing-assistant-ground)"/>
+  <rect width="640" height="360" fill="url(#writing-assistant-pattern)"/>
+  <rect x="232.0" y="98.0" width="176" height="176" rx="40" fill="#000000" fill-opacity="0.18"/>
+  <clipPath id="writing-assistant-tile"><rect x="232.0" y="88.0" width="176" height="176" rx="40"/></clipPath>
+  <g clip-path="url(#writing-assistant-tile)">
+    <rect x="232.0" y="88.0" width="176" height="176" fill="url(#writing-assistant-ground)"/>
+    <g transform="translate(232.0 88.0) scale(0.6875)">
+      <path d="M120 52 C126 104 148 126 200 132 C148 138 126 160 120 212 C114 160 92 138 40 132 C92 126 114 104 120 52Z" fill="#ffffff"/>
+          <path d="M190 40 C192.5 58 200 65.5 218 68 C200 70.5 192.5 78 190 96 C187.5 78 180 70.5 162 68 C180 65.5 187.5 58 190 40Z" fill="#ffffff" fill-opacity="0.85"/>
+    </g>
+  </g>
+  <rect x="232.75" y="88.75" width="174.5" height="174.5" rx="39.25" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1.5"/>
+</svg>

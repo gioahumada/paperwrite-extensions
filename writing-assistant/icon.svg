@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="writing-assistant-ground" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+    <pattern id="writing-assistant-pattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <g transform="scale(1)">
+          <path d="M10 4 L11.6 8.4 L16 10 L11.6 11.6 L10 16 L8.4 11.6 L4 10 L8.4 8.4Z" fill="#ffffff" fill-opacity="0.16"/>
+          <path d="M30 24 L31 27 L34 28 L31 29 L30 32 L29 29 L26 28 L29 27Z" fill="#ffffff" fill-opacity="0.1"/>
+      </g>
+    </pattern>
+  </defs>
+  <rect width="256" height="256" fill="url(#writing-assistant-ground)"/>
+  <rect width="256" height="256" fill="url(#writing-assistant-pattern)"/>
+  <path d="M120 52 C126 104 148 126 200 132 C148 138 126 160 120 212 C114 160 92 138 40 132 C92 126 114 104 120 52Z" fill="#ffffff"/>
+          <path d="M190 40 C192.5 58 200 65.5 218 68 C200 70.5 192.5 78 190 96 C187.5 78 180 70.5 162 68 C180 65.5 187.5 58 190 40Z" fill="#ffffff" fill-opacity="0.85"/>
+</svg>

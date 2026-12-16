@@ -42,7 +42,7 @@ Use the standard `[package]` header with a unique id, kind, version, name, descr
 
 #### `kind = "extension"`
 
-Put `package.toml`, `LICENSE`, `main.rs` and `main.wasm` in `<id>/`. Add a `preview.svg` or `preview.png` (16:9, such as 640×360, `preview.<language>.svg` for another language) to show in the store's card and page; without one the store draws a plain cover.
+Put `package.toml`, `LICENSE`, `main.rs` and `main.wasm` in `<id>/`. Add a `preview.svg` or `preview.png` (16:9, such as 640×360, `preview.<language>.svg` for another language) to show in the store's card and page; without one the store draws a plain cover. Add an `icon.svg` or `icon.png` (square, such as 256×256, edge to edge: the store rounds its corners) for its tile in the store and in Settings; without one it shows a puzzle piece. The maintainers' extensions each have a color and a pattern of their own, in their icon and on their cover.
 See `word-count/main.rs` for a buildable example.
 
 ```toml
