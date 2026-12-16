@@ -1,0 +1,176 @@
+{
+  "format": 2,
+  "commit": "893a2b274c77cf7940b8ddd421da9ee83f70bcde",
+  "items": [
+    {
+      "id": "terminal",
+      "kind": "extension",
+      "version": "1.0.2",
+      "name": {
+        "en": "Terminal",
+        "es": "Terminal"
+      },
+      "description": {
+        "en": "A terminal under the page for each project, opened beside Export and started in the project's folder. Its commands run as you, with your access.",
+        "es": "Una terminal bajo la página para cada proyecto, que se abre junto a Exportar y empieza en la carpeta del proyecto. Sus comandos se ejecutan como tú, con tu acceso."
+      },
+      "authors": [
+        "gioahumada"
+      ],
+      "license": "MIT",
+      "tags": [],
+      "credits": [],
+      "verified": true,
+      "path": "terminal",
+      "sha256": "0cbc3db00416668cb703b799e8ef14cf3023f6c28474551c34856475ed4ffb10",
+      "size": 20497,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "c4df2ba512b6b72948fdaf707a1ed38e11fe6bebc0ca46514d4317180fc3cb84",
+          "size": 1073
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "4539779475219938e7ad729aa9e510cd13f7b9df672fbbeac5ce8f3e6f2e4bcc",
+          "size": 1087
+        },
+        {
+          "path": "main.rs",
+          "sha256": "f593f801667418b2e56720fe3c5095035e275de3e2bf22fb50ed31822557aa73",
+          "size": 502
+        },
+        {
+          "path": "main.wasm",
+          "sha256": "7c846262f3972487042bc3f6009bee9a4cf45d1d9fb70f4d356b1aeba1b8c1b4",
+          "size": 15623
+        },
+        {
+          "path": "package.toml",
+          "sha256": "f466088e95c04e02a4a98b77477a35a0cb821f2a892f440971ae9cf14bb04dfa",
+          "size": 580
+        },
+        {
+          "path": "preview.svg",
+          "sha256": "dbececbaae2cdbf020d03fbbc2a14b8f6c407d89e91f186a9d16da556adf19bb",
+          "size": 1632
+        }
+      ]
+    },
+    {
+      "id": "word-count",
+      "kind": "extension",
+      "version": "1.1.2",
+      "name": {
+        "en": "Word Count",
+        "es": "Contador de palabras"
+      },
+      "description": {
+        "en": "Shows the word count of the open text in the bottom bar as you write.",
+        "es": "Muestra en la barra inferior cuántas palabras tiene el texto abierto mientras escribes."
+      },
+      "authors": [
+        "gioahumada"
+      ],
+      "license": "MIT",
+      "tags": [],
+      "credits": [],
+      "verified": true,
+      "path": "word-count",
+      "sha256": "b66bb29ccf11b090e446af08f657a970d9d45fc04c47f83a8d3f844e317dda92",
+      "size": 32650,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "c4df2ba512b6b72948fdaf707a1ed38e11fe6bebc0ca46514d4317180fc3cb84",
+          "size": 1073
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "b7bade578ffe54f3d13593c502d7b1d010c8dc4f0c0ca83756e748ce25fe8b47",
+          "size": 986
+        },
+        {
+          "path": "main.rs",
+          "sha256": "9373cc623597a05237ebd2508c19b5eb7a3e9c73949904f62de2ffd95eae7d86",
+          "size": 925
+        },
+        {
+          "path": "main.wasm",
+          "sha256": "d6a278dd5abc78c593229c1531d327ada41d674594bcbda9ebbc128ff7b08e0b",
+          "size": 27684
+        },
+        {
+          "path": "package.toml",
+          "sha256": "2d2542ecf94abbaaa78d93f212ed73d3ea1b2b813aab8587078e2717ba99e455",
+          "size": 445
+        },
+        {
+          "path": "preview.svg",
+          "sha256": "90ccfb22aca2bfa5230e277ce085f31373e616e7b879d2e7284ada185f6d4d2c",
+          "size": 1537
+        }
+      ]
+    },
+    {
+      "id": "writing-assistant",
+      "kind": "extension",
+      "version": "1.3.1",
+      "name": {
+        "en": "Writing Assistant",
+        "es": "Asistente de escritura"
+      },
+      "description": {
+        "en": "Chat about your paper, rewrite or translate selected text, and get suggestions as you type. Uses the agents installed on your computer (Claude Code, Codex, Antigravity, OpenCode, Kimi, Pi and any other that speaks the Agent Client Protocol) with their own sign-in, or Apple Intelligence on the Mac. Your agent and provider may retain messages and charge for usage. Review changes before applying them.",
+        "es": "Conversa sobre tu artículo, reescribe o traduce una selección y recibe sugerencias mientras escribes. Usa los agentes instalados en tu computador (Claude Code, Codex, Antigravity, OpenCode, Kimi, Pi y cualquier otro compatible con el Agent Client Protocol) con su propia sesión, o Apple Intelligence en el Mac. El agente y su proveedor pueden guardar los mensajes y cobrar por el uso. Revisa cada cambio antes de aplicarlo."
+      },
+      "authors": [
+        "gioahumada"
+      ],
+      "license": "MIT",
+      "tags": [],
+      "credits": [],
+      "verified": true,
+      "path": "writing-assistant",
+      "sha256": "1cda143d998d4226a06095e0ee8a48a21a5807b1db950fdc7ca96c9699bb804c",
+      "size": 37636,
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "c4df2ba512b6b72948fdaf707a1ed38e11fe6bebc0ca46514d4317180fc3cb84",
+          "size": 1073
+        },
+        {
+          "path": "es.strings",
+          "sha256": "bd40d629f33c46acdebf68aae5593e57b745665014bccff0f060b3099b620130",
+          "size": 4346
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "d240e59f60b89460352dc5889b528b48cf716c250b4b48f56d2f9254717573e4",
+          "size": 1150
+        },
+        {
+          "path": "main.rs",
+          "sha256": "4e3c5b27f5ca16c6060ba6e2758b601e042c4e796686c8d81f7d780b6a519fd1",
+          "size": 1103
+        },
+        {
+          "path": "main.wasm",
+          "sha256": "517dbd11652deae7dfdd1a9edcb33b3a15ff6f6c5402000fa4925c9cb198d166",
+          "size": 24056
+        },
+        {
+          "path": "package.toml",
+          "sha256": "d5c1976bb79c05c43bc192f8d971b70475113aed2ede575d5bcb370c5200e905",
+          "size": 4186
+        },
+        {
+          "path": "preview.svg",
+          "sha256": "cf15d539541f430f28b571ea0c67448c082c4e845d254b000949618cda501dc5",
+          "size": 1722
+        }
+      ]
+    }
+  ]
+}
