@@ -1,0 +1,15 @@
+format = 1
+
+[package]
+id = "word-count"
+kind = "extension"
+version = "1.1.1"
+authors = ["gioahumada"]
+license = "MIT"
+name = { en = "Word Count", es = "Contador de palabras" }
+description = { en = "Shows the word count of the open text in the bottom bar as you write.", es = "Muestra en la barra inferior cuántas palabras tiene el texto abierto mientras escribes." }
+
+[extension]
+api = 1
+permissions = ["editor:read"]
+surfaces = ["status-bar"]
