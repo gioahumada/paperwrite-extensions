@@ -65,3 +65,7 @@
 "Whole manuscript" = "Todo el manuscrito";
 "Suggestions show faint at the end of what you write; Tab accepts them. Apple Intelligence runs on this Mac; other agents get the text around the caret and use their quota." = "Las sugerencias aparecen tenues al final de lo que escribes; Tab las acepta. Apple Intelligence funciona en este Mac; los demás agentes reciben el texto alrededor del cursor y usan su cuota.";
 "Default agent" = "Agente predeterminado";
+"The project is no longer open." = "El proyecto ya no está abierto.";
+"The manuscript changed. Ask again before applying these changes." = "El manuscrito cambió. Vuelve a preguntar antes de aplicar estos cambios.";
+"The assistant isn't allowed to change the manuscript." = "El asistente no tiene permiso para cambiar el manuscrito.";
+"Couldn't save %@: %@" = "No se pudo guardar %@: %@";
