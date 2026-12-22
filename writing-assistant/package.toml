@@ -2,11 +2,11 @@ format = 1
 [package]
 id = "writing-assistant"
 kind = "extension"
-version = "1.4.0"
+version = "1.4.1"
 authors = ["gioahumada"]
 license = "MIT"
 name = { en = "Writing Assistant", es = "Asistente de escritura" }
-description = { en = "Chat about your paper, rewrite or translate selected text, and get suggestions as you type. Uses the agents installed on your computer (Claude Code, Codex, Antigravity, OpenCode, Kimi, Pi and any other that speaks the Agent Client Protocol) with their own sign-in, or Apple Intelligence on the Mac. Your agent and provider may retain messages and charge for usage. Review changes before applying them.", es = "Conversa sobre tu artículo, reescribe o traduce una selección y recibe sugerencias mientras escribes. Usa los agentes instalados en tu computador (Claude Code, Codex, Antigravity, OpenCode, Kimi, Pi y cualquier otro compatible con el Agent Client Protocol) con su propia sesión, o Apple Intelligence en el Mac. El agente y su proveedor pueden guardar los mensajes y cobrar por el uso. Revisa cada cambio antes de aplicarlo." }
+description = { en = "Chat about your paper, rewrite or translate selected text, and get suggestions as you type. Uses the agents installed on your computer (Claude Code, Codex, Antigravity, OpenCode, Kimi, Pi and any other that speaks the Agent Client Protocol) with their own sign-in. Your agent and provider may retain messages and charge for usage. Review changes before applying them.", es = "Conversa sobre tu artículo, reescribe o traduce una selección y recibe sugerencias mientras escribes. Usa los agentes instalados en tu computador (Claude Code, Codex, Antigravity, OpenCode, Kimi, Pi y cualquier otro compatible con el Agent Client Protocol) con su propia sesión. El agente y su proveedor pueden guardar los mensajes y cobrar por el uso. Revisa cada cambio antes de aplicarlo." }
 
 [extension]
 api = 1
